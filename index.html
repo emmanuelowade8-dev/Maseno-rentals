@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maseno Rentals</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial;margin:0;background:#f7f5ff;padding-bottom:80px}
+.top{background:white;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-weight:900;font-size:20px;color:#5b2ee5}
+.logo span{color:#ff7a00}
+.callbtn{background:#5b2ee5;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:bold}
+.hero{margin:12px;border-radius:20px;overflow:hidden;position:relative;height:220px;background:url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800') center/cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7),rgba(0,0,0,.1))}
+.hero-text{position:absolute;bottom:16px;left:16px;right:16px;z-index:2;color:white}
+.hero-text h1{margin:0;font-size:26px;line-height:1.1}
+.hero-text p{margin:6px 0 12px;font-size:13px;opacity:.9}
+.search{background:white;display:flex;padding:6px;border-radius:30px}
+.search input{border:none;outline:none;flex:1;padding:10px 12px;border-radius:30px}
+.search button{background:#ff7a00;color:white;border:none;padding:10px 18px;border-radius:30px;font-weight:bold}
+.pills{display:flex;gap:8px;padding:4px 16px;overflow:auto}
+.pill{background:white;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:bold;white-space:nowrap}
+.pill.active{background:#5b2ee5;color:white}
+.section{padding:12px 16px 4px;display:flex;justify-content:space-between;align-items:center}
+.section h2{margin:0;font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 16px}
+.card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px #ddd}
+.card img{width:100%;height:110px;object-fit:cover}
+.card-body{padding:10px}
+.card-body h3{margin:0;font-size:14px}
+.card-body p{margin:4px 0;font-size:12px;color:#666}
+.price{color:#5b2ee5;font-weight:900}
+.wa{display:block;background:#25D366;color:white;text-align:center;padding:9px;border-radius:10px;text-decoration:none;font-size:13px;font-weight:bold;margin-top:8px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #eee}
+.bottom a{text-decoration:none;color:#5b2ee5;font-weight:bold;font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="top">
+<div class="logo">MASENO <span>RENTALS</span></div>
+<a class="callbtn" href="tel:0184784075">Call Now</a>
+</div>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Find Your Next Home<br>In Maseno</h1>
+<p>By Kingsman Tech • Near Maseno University</p>
+<div class="search">
+<input placeholder="Search Bedsitter, 1 Bedroom...">
+<button>Search</button>
+</div>
+</div>
+</div>
+
+<div class="pills">
+<div class="pill active">All</div>
+<div class="pill">Bedsitter</div>
+<div class="pill">Single Room</div>
+<div class="pill">1 Bedroom</div>
+<div class="pill">2 Bedroom</div>
+</div>
+
+<div class="section"><h2>Featured Houses</h2><span style="color:#5b2ee5;font-size:13px;font-weight:bold">See All →</span></div>
+
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600">
+<div class="card-body"><h3>Bedsitter - Town</h3><p>Water + WiFi • Near Uni</p><div class="price">KSh 4,000/mo</div><a class="wa" href="https://wa.me/254180183917?text=Hi, I want Bedsitter Town">WhatsApp</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600">
+<div class="card-body"><h3>1 Bedroom - Near Uni</h3><p>Secure • Close to gate</p><div class="price">KSh 7,000/mo</div><a class="wa" href="https://wa.me/254180183917?text=Hi, I want 1 Bedroom">WhatsApp</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600">
+<div class="card-body"><h3>Single Room</h3><p>For Students • Water</p><div class="price">KSh 2,500/mo</div><a class="wa" href="https://wa.me/254180183917?text=Hi, I want Single Room">WhatsApp</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600">
+<div class="card-body"><h3>2 Bedroom - Town</h3><p>Family • Parking</p><div class="price">KSh 10,000/mo</div><a class="wa" href="https://wa.me/254180183917?text=Hi, I want 2 Bedroom">WhatsApp</a></div>
+</div>
+</div>
+
+<div class="bottom">
+<a href="tel:0184784075">📞<br>Call</a>
+<a href="https://wa.me/254180183917">💬<br>WhatsApp<br>0180183917</a>
+<a href="#">🏠<br>Home</a>
+</div>
+
+</body>
+</html>
